@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "product": "Huawei MTOOL Firmware Matrix",
+  "matrixVersion": "2026.12.21",
+  "family": "V2",
+  "familyName": "LUNA2000 Commercial & Industrial",
+  "publishedAt": "2026-12-21T14:44:38.402Z",
+  "sourceFile": "LUNA2000B Commercial and Industrial Grid Forming Energy Storage Solution Version Implementation Recommendation List (1).xlsx",
+  "latestReleaseDate": "2026-11-10",
+  "sheetNames": [
+    "Instructions",
+    "Revision Record",
+    "LUNA2000-(97KWH-200KWH) Series",
+    "LUNA2000-(107-241) Series"
+  ],
+  "recommendations": [
+    {
+      "label": "LUNA2000-(97KWH-200KWH) Series",
+      "generation": 20,
+      "inheritsOlder": false,
+      "codes": [],
+      "scenario": "",
+      "items": [
+        {
+          "part": "PCS",
+          "equipment": "PCS",
+          "versionType": "Recommended Version",
+          "version": "PCS2000MA V100R023C00SPC181",
+          "releaseDate": "2026-07-13",
+          "note": "[Optimized features]:\n1.Optimize the issue of VSG mode high/low voltage ride-through trigger threshold being reset to zero."
+        },
+        {
+          "part": "ESS",
+          "equipment": "LUNA2000B",
+          "versionType": "Recommended Version",
+          "version": "LUNA2000B V100R023C00SPC461",
+          "releaseDate": "2026-11-04",
+          "note": "[Optimized Features] :\n1. Optimize the fault judgment logic of the CO sensor: shorten the judgment time for fault filtering when replacing the sensor.\n2. Change the fire suppression module's countdown from 20 seconds to 30 seconds.\n3. Fix the logic for calculating rechargeable power."
+        },
+        {
+          "part": "SACU",
+          "equipment": "SmartLogger 3000",
+          "versionType": "Recommended Version",
+          "version": "SmartLogger V300R024C10SPC275",
+          "releaseDate": "2026-10-22",
+          "note": "Applicable to global energy storage projects, PV-only projects, PV-storage projects, microgrid projects, residential scenarios, and industrial cooperation projects in China."
+        }
+      ]
+    },
+    {
+      "label": "LUNA2000-(107-241) Series",
+      "generation": 20,
+      "inheritsOlder": false,
+      "codes": [],
+      "scenario": "",
+      "items": [
+        {
+          "part": "ESS",
+          "equipment": "LUNA2000B",
+          "versionType": "Recommended Version",
+          "version": "LUNA2000B V200R026C10SPC106",
+          "releaseDate": "2026-10-27",
+          "note": "Unrestricted release."
+        },
+        {
+          "part": "SACU",
+          "equipment": "SmartLogger 3000",
+          "versionType": "Recommended Version",
+          "version": "SmartLogger V300R026C10SPC210",
+          "releaseDate": "2026-10-21",
+          "note": "Restricted release. Need to apply."
+        },
+        {
+          "part": "SACU",
+          "equipment": "SmartLogger 5000 / SmartMGC5000B",
+          "versionType": "Recommended Version",
+          "version": "SmartLogger5000B V100R026C10SPC221",
+          "releaseDate": "2026-11-10",
+          "note": "Restricted release. Need to apply."
+        }
+      ]
+    }
+  ],
+  "compatibility": [],
+  "versions": {
+    "PCS": [
+      "PCS2000MA V100R023C00SPC181"
+    ],
+    "ESS": [
+      "LUNA2000B V100R023C00SPC461",
+      "LUNA2000B V200R026C10SPC106"
+    ],
+    "SACU": [
+      "SmartLogger V300R024C10SPC275",
+      "SmartLogger V300R026C10SPC210",
+      "SmartLogger5000B V100R026C10SPC221"
+    ]
+  }
+}
