@@ -1,0 +1,17 @@
+
+{
+  "product": "Huawei MTOOL",
+  "channel": "stable",
+  "latest_version": "1.17.3",
+  "release_date": "2026-12-21",
+  "download": {
+    "filename": "Huawei_Mtool_V1.17.3_SEND_FEEDBACK.html",
+    "provider": "Huawei OneBox",
+    "url": "https://clouddrive-fra.huawei.com/api/333D36BB985467923E58300867B1E3A2405A59E7ABBD1AA2812B4BBE/48d6f3bc87ae61441ef02f6f18287e40/Huawei_Mtool_V1.17.3_SEND_FEEDBACK.html"
+  },
+  "release_notes": [
+    "Integrated Send Feedback feature",
+    "Unified ESS navigation",
+    "Improved application interface"
+  ]
+}
