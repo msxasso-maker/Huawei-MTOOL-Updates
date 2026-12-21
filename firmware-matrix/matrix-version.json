@@ -1,0 +1,20 @@
+{
+  "product": "Huawei MTOOL Firmware Matrix",
+  "schemaVersion": 1,
+  "matrix_version": "2026.12.21",
+  "published_at": "2026-12-21T14:44:38.403Z",
+  "families": {
+    "V1": {
+      "file": "firmware-matrix/current/firmware-matrix-V1.json",
+      "version": "2026.12.21",
+      "latest_release_date": "2026-10-22",
+      "sha256": "0bd4879db991b4e5cd722a3b945cc2069d8bcda5d01344fa54cef791983d9398"
+    },
+    "V2": {
+      "file": "firmware-matrix/current/firmware-matrix-V2.json",
+      "version": "2026.12.21",
+      "latest_release_date": "2026-11-10",
+      "sha256": "dc1faac438892ef434d34b899296116306e50df8b47989f8e19abf481085219e"
+    }
+  }
+}
