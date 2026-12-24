@@ -1,18 +1,18 @@
 {
-  "product": "MTOOL",
-  "channel": "stable",
-  "latest_version": "1.0",
-  "release_date": "2026-12-24",
-  "download": {
-    "filename": "MTOOL_Update_V1.0.exe",
-    "provider": "Huawei OneBox",
-    "url": "https://clouddrive-fra.huawei.com/api/3994B13B738598E8CE580B3FFAECFD88BCBCF1127D5A4C94830C57B6/5a266ce4a4cc438b483522e9135ed705/MTOOL_Update_V1.0.exe"
-  },
-  "release_notes": [
-    "First official public release of MTOOL",
-    "Unified MTOOL platform",
-    "Integrated Firmware Assistant",
-    "Improved application interface",
-    "Official EXE update installer"
-  ]
+"product": "MTOOL",
+"channel": "stable",
+"latest_version": "1.0",
+"release_date": "2026-12-24",
+"download": {
+"filename": "MTOOL_Update_V1.0.exe",
+"provider": "Huawei OneBox",
+"url": "https://clouddrive-fra.huawei.com/api/3994B13B738598E8CE580B3FFAECFD88BCBCF1127D5A4C94830C57B6/5a266ce4a4cc438b483522e9135ed705/MTOOL_Update_V1.0.exe"
+},
+"release_notes": [
+"First official public release of MTOOL",
+"Unified MTOOL platform",
+"Integrated Firmware Assistant",
+"Improved application interface",
+"Official EXE update installer"
+]
 }
